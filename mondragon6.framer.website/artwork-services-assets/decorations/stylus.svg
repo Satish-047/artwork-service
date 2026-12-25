@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="barrel" x1="57" y1="198" x2="206" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8f959d"/>
+      <stop offset=".28" stop-color="#f2f3f4"/>
+      <stop offset=".62" stop-color="#aeb5bc"/>
+      <stop offset="1" stop-color="#f8fafb"/>
+    </linearGradient>
+    <filter id="shadow" x="22" y="20" width="220" height="224" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <path d="m47 207 115-158q12-17 31-3l18 14q17 12 4 29L95 230l-35-9-13-14Z" fill="#000" opacity=".45" filter="url(#shadow)"/>
+  <path d="m48 205 117-159q11-15 27-3l19 14q14 11 3 26L95 225l-35-8-12-12Z" fill="#30333a"/>
+  <path d="m59 197 108-147q8-11 19-3l18 13q10 8 2 19L87 218l-21-6-7-15Z" fill="url(#barrel)"/>
+  <path d="m61 197 26 21-28-6-11-11 13-4Z" fill="#f5a623"/>
+  <path d="m48 205 12-4 27 17-21 13-18-26Z" fill="#5b6068"/>
+  <path d="m48 205 12-4 12 17-11 18-13-31Z" fill="#dfe3e6"/>
+  <path d="m177 57 18 13m-34-2 31 23m-40-11 32 24" stroke="#fff" stroke-opacity=".82" stroke-width="4" stroke-linecap="round"/>
+  <path d="m91 215 103-140" stroke="#646a72" stroke-opacity=".48" stroke-width="3" stroke-linecap="round"/>
+</svg>

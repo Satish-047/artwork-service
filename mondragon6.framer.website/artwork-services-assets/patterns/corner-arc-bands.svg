@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <g stroke="#F2D9D0" stroke-width="5" opacity=".78">
+    <path d="M320 8C152 8 8 152 8 320"/>
+    <path d="M320 28C163 28 28 163 28 320"/>
+    <path d="M320 48C174 48 48 174 48 320"/>
+    <path d="M320 68C185 68 68 185 68 320"/>
+    <path d="M320 88C196 88 88 196 88 320"/>
+    <path d="M320 108C207 108 108 207 108 320"/>
+    <path d="M320 128C218 128 128 218 128 320"/>
+  </g>
+</svg>

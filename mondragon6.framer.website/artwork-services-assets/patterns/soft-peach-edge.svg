@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <radialGradient id="peach" cx="0" cy="0" r="1" gradientTransform="matrix(260 0 0 260 320 320)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6DDD3" stop-opacity=".72"/>
+      <stop offset=".55" stop-color="#F8E8E2" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#FFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#peach)" d="M0 0h320v320H0z"/>
+</svg>

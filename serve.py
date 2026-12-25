@@ -13,6 +13,7 @@ import mimetypes
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "mondragon6.framer.website"
 EXTERNAL = ROOT / "_external"
+ASSETS = SITE / "artwork-services-assets"
 
 PAGES = {
     "/": "index.html",
@@ -56,19 +57,31 @@ class Handler(SimpleHTTPRequestHandler):
 
     def _resolve(self, path):
         if path.startswith("/_external/"):
-            return EXTERNAL / path[len("/_external/") :]
+            return _inside(EXTERNAL, path[len("/_external/") :])
+        if path.startswith("/artwork-services-assets/"):
+            return _inside(ASSETS, path[len("/artwork-services-assets/") :])
         key = path if path == "/" else path.rstrip("/")
         if key in PAGES:
             return SITE / PAGES[key]
         rel = path.lstrip("/")
         if path.startswith("/works/") and not rel.endswith(".html"):
-            html = SITE / (rel + ".html")
-            if html.is_file():
+            html = _inside(SITE, rel + ".html")
+            if html is not None and html.is_file():
                 return html
-        candidate = SITE / rel
-        if candidate.is_file():
+        candidate = _inside(SITE, rel)
+        if candidate is not None and candidate.is_file():
             return candidate
         return None
+
+
+def _inside(base, relative):
+    """Resolve a request path only if it remains under its allowed asset root."""
+    candidate = (base / relative).resolve()
+    try:
+        candidate.relative_to(base.resolve())
+    except ValueError:
+        return None
+    return candidate
 
 
 def _slice_ranges(data, spec):
@@ -91,8 +104,8 @@ def _slice_ranges(data, spec):
 
 
 def main():
-    server = ThreadingHTTPServer(("0.0.0.0", 8765), Handler)
-    print("Serving on port 8765 (this computer and other devices on the same Wi-Fi)")
+    server = ThreadingHTTPServer(("127.0.0.1", 8765), Handler)
+    print("Serving locally on 127.0.0.1:8765")
     server.serve_forever()
 
 

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" fill="none">
+<defs>
+  <linearGradient id="chrome" x1="0" y1=".3" x2="1" y2=".65">
+    <stop stop-color="#353e43"/><stop offset=".09" stop-color="#77858d"/>
+    <stop offset=".19" stop-color="#dce5e9"/><stop offset=".28" stop-color="#fafcfd"/>
+    <stop offset=".39" stop-color="#c7d1d6"/><stop offset=".49" stop-color="#7f8d95"/>
+    <stop offset=".52" stop-color="#edf3f5"/><stop offset=".64" stop-color="#a5b2b9"/>
+    <stop offset=".77" stop-color="#59676f"/><stop offset=".88" stop-color="#a8b5bb"/>
+    <stop offset="1" stop-color="#344047"/>
+  </linearGradient>
+  <linearGradient id="face" x1="0" y1="0" x2=".8" y2="1">
+    <stop stop-color="#fff"/><stop offset=".31" stop-color="#e6edf0"/>
+    <stop offset=".6" stop-color="#a2afb5"/><stop offset=".78" stop-color="#f0f4f5"/>
+    <stop offset="1" stop-color="#7b8990"/>
+  </linearGradient>
+  <linearGradient id="bevel" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#fff"/><stop offset=".48" stop-color="#b4c0c5"/>
+    <stop offset=".52" stop-color="#65737b"/><stop offset="1" stop-color="#303a40"/>
+  </linearGradient>
+  <linearGradient id="rubber" x1="0" y1="0" x2="1" y2=".15">
+    <stop stop-color="#101417"/><stop offset=".18" stop-color="#30383d"/>
+    <stop offset=".34" stop-color="#59636a"/><stop offset=".48" stop-color="#343c41"/>
+    <stop offset=".7" stop-color="#171d21"/><stop offset=".89" stop-color="#252c31"/>
+    <stop offset="1" stop-color="#0c1012"/>
+  </linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2=".1">
+    <stop stop-color="#333e44"/><stop offset=".25" stop-color="#f5f8fa"/>
+    <stop offset=".5" stop-color="#9ba8af"/><stop offset=".75" stop-color="#e3e9ec"/><stop offset="1" stop-color="#4b565d"/>
+  </linearGradient>
+  <radialGradient id="node" cx=".32" cy=".25" r=".8">
+    <stop stop-color="#ffb44e"/><stop offset=".48" stop-color="#ff8028"/><stop offset="1" stop-color="#ec5214"/>
+  </radialGradient>
+  <filter id="soft" x="-50%" y="-35%" width="200%" height="190%"><feGaussianBlur stdDeviation="4.5"/></filter>
+</defs>
+<!-- A single curve terminates at the nib tip. -->
+<g stroke="#f5a51b" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M28 108 C53 42 120 35 169 98" stroke-width="1.8"/>
+  <path d="M28 108 L53 42 M120 35 L169 98" stroke-width="1.2" opacity=".8"/>
+</g>
+<g fill="url(#node)" stroke="#ffab42" stroke-width=".8">
+  <circle cx="28" cy="108" r="4.2"/><circle cx="53" cy="42" r="4.5"/>
+  <circle cx="120" cy="35" r="4.5"/>
+</g>
+<g transform="translate(125 168) rotate(32) scale(1.15)">
+  <path d="M0 -72 C5 -48 18 -20 30 1 Q29 13 19 38 L15 48 13 76 Q0 82 -13 76 L-15 48 -19 38 Q-29 13 -30 1 C-18 -20 -5 -48 0 -72Z" fill="#000" opacity=".55" filter="url(#soft)" transform="translate(3 5)"/>
+  <path d="M0 -72 C5 -48 18 -20 30 1 Q29 13 19 38 L15 48 13 76 Q0 82 -13 76 L-15 48 -19 38 Q-29 13 -30 1 C-18 -20 -5 -48 0 -72Z" fill="#000" opacity=".55" filter="url(#soft)" transform="translate(3 5)"/>
+  <path d="M0 -72 C5 -48 18 -20 30 1 Q29 13 19 38 L15 45 Q0 50 -15 45 L-19 38 Q-29 13 -30 1 C-18 -20 -5 -48 0 -72Z" fill="url(#chrome)" stroke="#87959c" stroke-width="1"/>
+  <path d="M0 -72 C-5 -42 -17 -17 -26 1 Q-24 16 -14 35 Q-6 39 0 40 L0 -72Z" fill="url(#face)"/>
+  <path d="M0 -72 C7 -45 18 -17 26 1 Q24 18 14 35 Q8 39 0 40 L0 -72Z" fill="url(#bevel)" opacity=".8"/>
+  <path d="M-29 1 Q-26 19 -18 38 L-14 43 M29 1 Q26 19 18 38 L14 43" stroke="#e7eef1" stroke-opacity=".65" stroke-width="1.1"/>
+  <path d="M0 -69 C-1 -45 -1 -23 0 -8" stroke="#3f4b52" stroke-width="1.5"/>
+  <path d="M2 -64 L2 -13" stroke="#fff" stroke-opacity=".85" stroke-width=".8"/>
+  <circle cx="0" cy="-5" r="5.4" fill="#49555c" stroke="#e4ebee" stroke-width="1.1"/>
+  <circle cx=".6" cy="-4.5" r="3.3" fill="#232d32"/>
+  <path d="M-16 34 Q0 39 16 34 L15 44 Q0 50 -15 44Z" fill="url(#ring)" stroke="#68747b" stroke-width=".8"/>
+  <path d="M-15 44 Q0 49 15 44 L13 73 Q0 80 -13 73Z" fill="url(#rubber)" stroke="#1b2226" stroke-width="1"/>
+  <path d="M-12 50 Q0 54 12 50 M-12 54 Q0 58 12 54" stroke="#879198" stroke-opacity=".35" stroke-width=".8"/>
+  <path d="M-13 71 Q0 76 13 71 L13 75 Q0 81 -13 75Z" fill="url(#ring)"/>
+  <path d="M-9 -23 Q-15 -8 -20 2" stroke="#fff" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round"/>
+</g>
+</svg>

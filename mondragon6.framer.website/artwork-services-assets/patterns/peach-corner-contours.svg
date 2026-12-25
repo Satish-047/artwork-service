@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 200" fill="none">
+  <defs>
+    <radialGradient id="warm-corner" cx="1" cy="0" r="1" gradientTransform="matrix(0 200 -180 0 180 0)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5DCD4" stop-opacity=".78"/>
+      <stop offset=".55" stop-color="#F8E9E4" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#FFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#warm-corner)" d="M0 0h180v200H0z"/>
+  <g stroke="#FFF8F5" stroke-width="2.4" opacity=".95">
+    <path d="M180 8C109 20 47 76 8 200"/>
+    <path d="M180 29C116 40 61 93 29 200"/>
+    <path d="M180 50C123 60 75 110 50 200"/>
+    <path d="M180 71C130 80 89 127 71 200"/>
+    <path d="M180 92C137 100 103 144 92 200"/>
+  </g>
+</svg>

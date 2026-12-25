@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" rx="28" fill="#f6f7f8"/>
+<text x="60" y="62" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#26384a">Updated assets — cropped and resized</text>
+<text x="60" y="94" font-family="Arial,sans-serif" font-size="16" fill="#64748b">New reference-based panels, plus existing pointer and background patterns</text>
+<rect x="60" y="130" width="340" height="270" rx="20" fill="#fff" stroke="#dce1e6"/>
+<text x="80" y="160" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#30465b">Side toolbar</text>
+<rect x="75" y="174" width="310" height="212" rx="12" fill="#222326"/>
+<image href="/assets/side-toolbar-panel.png" x="85" y="178" width="290" height="200" preserveAspectRatio="xMidYMid meet"/>
+<rect x="430" y="130" width="340" height="270" rx="20" fill="#fff" stroke="#dce1e6"/>
+<text x="450" y="160" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#30465b">Layers panel</text>
+<rect x="445" y="174" width="310" height="212" rx="12" fill="#222326"/>
+<image href="/assets/layers-side-panel.png" x="455" y="178" width="290" height="200" preserveAspectRatio="xMidYMid meet"/>
+<rect x="800" y="130" width="340" height="270" rx="20" fill="#fff" stroke="#dce1e6"/>
+<text x="820" y="160" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#30465b">Yellow dot pattern</text>
+<rect x="815" y="174" width="310" height="212" rx="12" fill="#222326"/>
+<g fill="none" transform="translate(875.00 156.00) scale(0.7422)"><g fill="#f5b21b"><circle cx="35" cy="35" r="5"/><circle cx="35" cy="67" r="5"/><circle cx="35" cy="99" r="5"/><circle cx="35" cy="131" r="5"/><circle cx="35" cy="163" r="5"/><circle cx="35" cy="195" r="5"/><circle cx="35" cy="227" r="5"/><circle cx="67" cy="35" r="5"/><circle cx="67" cy="67" r="5"/><circle cx="67" cy="99" r="5"/><circle cx="67" cy="131" r="5"/><circle cx="67" cy="163" r="5"/><circle cx="67" cy="195" r="5"/><circle cx="67" cy="227" r="5"/><circle cx="99" cy="35" r="5"/><circle cx="99" cy="67" r="5"/><circle cx="99" cy="99" r="5"/><circle cx="99" cy="131" r="5"/><circle cx="99" cy="163" r="5"/><circle cx="99" cy="195" r="5"/><circle cx="99" cy="227" r="5"/><circle cx="131" cy="35" r="5"/><circle cx="131" cy="67" r="5"/><circle cx="131" cy="99" r="5"/><circle cx="131" cy="131" r="5"/><circle cx="131" cy="163" r="5"/><circle cx="131" cy="195" r="5"/><circle cx="131" cy="227" r="5"/><circle cx="163" cy="35" r="5"/><circle cx="163" cy="67" r="5"/><circle cx="163" cy="99" r="5"/><circle cx="163" cy="131" r="5"/><circle cx="163" cy="163" r="5"/><circle cx="163" cy="195" r="5"/><circle cx="163" cy="227" r="5"/><circle cx="195" cy="35" r="5"/><circle cx="195" cy="67" r="5"/><circle cx="195" cy="99" r="5"/><circle cx="195" cy="131" r="5"/><circle cx="195" cy="163" r="5"/><circle cx="195" cy="195" r="5"/><circle cx="195" cy="227" r="5"/><circle cx="227" cy="35" r="5"/><circle cx="227" cy="67" r="5"/><circle cx="227" cy="99" r="5"/><circle cx="227" cy="131" r="5"/><circle cx="227" cy="163" r="5"/><circle cx="227" cy="195" r="5"/><circle cx="227" cy="227" r="5"/></g></g>
+<rect x="60" y="430" width="340" height="270" rx="20" fill="#fff" stroke="#dce1e6"/>
+<text x="80" y="460" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#30465b">Peach corner pattern</text>
+<rect x="75" y="474" width="310" height="212" rx="12" fill="#222326"/>
+<g fill="none" transform="translate(144.50 456.00) scale(0.9500)">
+  <defs>
+    <radialGradient id="warm-corner" cx="1" cy="0" r="1" gradientTransform="matrix(0 200 -180 0 180 0)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5DCD4" stop-opacity=".78"/>
+      <stop offset=".55" stop-color="#F8E9E4" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#FFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#warm-corner)" d="M0 0h180v200H0z"/>
+  <g stroke="#FFF8F5" stroke-width="2.4" opacity=".95">
+    <path d="M180 8C109 20 47 76 8 200"/>
+    <path d="M180 29C116 40 61 93 29 200"/>
+    <path d="M180 50C123 60 75 110 50 200"/>
+    <path d="M180 71C130 80 89 127 71 200"/>
+    <path d="M180 92C137 100 103 144 92 200"/>
+  </g>
+</g>
+<rect x="430" y="430" width="340" height="270" rx="20" fill="#fff" stroke="#dce1e6"/>
+<text x="450" y="460" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#30465b">Corner arc pattern</text>
+<rect x="445" y="474" width="310" height="212" rx="12" fill="#222326"/>
+<g fill="none" transform="translate(505.00 456.00) scale(0.5938)">
+  <g stroke="#F2D9D0" stroke-width="5" opacity=".78">
+    <path d="M320 8C152 8 8 152 8 320"/>
+    <path d="M320 28C163 28 28 163 28 320"/>
+    <path d="M320 48C174 48 48 174 48 320"/>
+    <path d="M320 68C185 68 68 185 68 320"/>
+    <path d="M320 88C196 88 88 196 88 320"/>
+    <path d="M320 108C207 108 108 207 108 320"/>
+    <path d="M320 128C218 128 128 218 128 320"/>
+  </g>
+</g>
+<rect x="800" y="430" width="340" height="270" rx="20" fill="#fff" stroke="#dce1e6"/>
+<text x="820" y="460" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#30465b">Cursor pointer</text>
+<rect x="815" y="474" width="310" height="212" rx="12" fill="#222326"/>
+<g fill="none" transform="translate(898.75 456.00) scale(2.9688)">
+  <path d="M4 3v46l11-10 8 18 8-4-8-18h15L4 3Z" fill="#111" stroke="#fff" stroke-linejoin="round" stroke-width="2"/>
+</g>
+</svg>
